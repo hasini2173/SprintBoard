@@ -263,35 +263,29 @@ The local API base URL is `http://localhost:5000/api`. Project, task, and notifi
 
 ## 10. Screenshots and Demonstration
 
-Screenshots and a demo video have not been added yet. Replace each placeholder with real project media before submission.
-
-### Login page
-
-> Placeholder: add a screenshot of the Login page.
+### Login Page
+![Login Page](screenshots/login.png)
 
 ### Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-> Placeholder: add a screenshot of the Dashboard.
+### Project Management
+![Projects](screenshots/projects.png)
 
-### Projects page
+### Task Management
+![Task Management](screenshots/tasks.png)
 
-> Placeholder: add a screenshot of project management.
+### Kanban Board
+![Kanban Board](screenshots/kanban.png)
 
-### Task management
+### Notifications
+![Notifications](screenshots/notifications.png)
 
-> Placeholder: add a screenshot of task management and filters.
+### User Profile
+![User Profile](screenshots/profile.png)
 
-### Kanban board
-
-> Placeholder: add a screenshot of the Kanban board.
-
-### Notifications and profile
-
-> Placeholder: add screenshots of notifications and the profile menu/page.
-
-### Demo video
-
-> Placeholder: add the demo video link.
+### Demo Video
+Demo video link will be added here.
 
 ## 11. AI Development Experience – Code0
 

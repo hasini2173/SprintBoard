@@ -61,17 +61,16 @@ The React/Vite application uses Axios to call the Express REST API. The API auth
 
 ```mermaid
 flowchart LR
-    Browser["Browser: React + Vite"]
-    Axios["Axios API client<br/>withCredentials"]
-    API["Express REST API<br/>authentication and ownership checks"]
-    Mongoose["Mongoose models"]
+    Browser["React + Vite"]
+    Axios["Axios API Client"]
+    API["Express REST API"]
+    DB["Mongoose"]
     Atlas[("MongoDB Atlas")]
 
     Browser --> Axios
-    Axios -->|"REST requests + cookie"| API
-    API --> Mongoose
-    Mongoose --> Atlas
-    API -->|"HttpOnly JWT cookie"| Browser
+    Axios --> API
+    API --> DB
+    DB --> Atlas
 ```
 
 ## 5. Project Structure
@@ -329,6 +328,6 @@ These are ideas for future work, not completed features:
 
 ## 14. Author Information
 
-- **Author:** `<Add your name>`
-- **GitHub:** `<Add your GitHub profile link>`
-- **LinkedIn:** `<Add your LinkedIn profile link>`
+**Author:** Hasini Nakka
+**GitHub:** https://github.com/hasini2173
+**LinkedIn:** https://www.linkedin.com/in/nakkahasini/
